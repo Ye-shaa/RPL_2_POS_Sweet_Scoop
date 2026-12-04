@@ -1,6 +1,5 @@
 Sweet Scoop Ice Cream - Sistem Informasi Point of Sale (POS)
 Disusun oleh: Ayesha Lutfun Nisa (2502034) - TI 3B
-Politeknik Purbaya Kabupaten Tegal
 
 Struktur Folder:
 - index.html        : Halaman utama aplikasi POS
